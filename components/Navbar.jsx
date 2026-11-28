@@ -48,7 +48,8 @@ export default function Navbar() {
         <div className="hidden sm:flex items-center gap-3">
           <a
             href="#app-download"
-            className="text-sm font-semibold text-gray-800 hover:text-orange-600 px-3 py-2 transition"
+            className="bg-gradient-to-r from-orange-600 to-red-600 hover:from-orange-500 hover:to-red-500 text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-md shadow-orange-500/20 transition transform hover:-translate-y-0.5"
+
           >
             Get App
           </a>
