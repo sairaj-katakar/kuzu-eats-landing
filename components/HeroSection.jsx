@@ -14,7 +14,7 @@ export default function HeroSection() {
     <section id="home" className="relative overflow-hidden bg-[#14110F] text-white">
       {/* Background Image with Dark Overlay */}
       <div
-        className="absolute inset-0 bg-cover bg-center opacity-35 scale-105"
+        className="absolute inset-0 bg-cover bg-center opacity-100 scale-105"
         style={{
           backgroundImage:
             "url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1800&q=80')",
